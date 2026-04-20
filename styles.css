@@ -1,0 +1,19 @@
+/* Only triggers when the class is active */
+.my-dark-mode #grid-table-container, 
+.my-dark-mode .grid-container, 
+.my-dark-mode .docs-sheet {
+    filter: invert(1) hue-rotate(180deg) !important;
+    background: #fff !important;
+}
+
+/* Fixes images and charts so they don't look like negatives */
+.my-dark-mode img, 
+.my-dark-mode .charts-container,
+.my-dark-mode .drawing-container {
+    filter: invert(1) hue-rotate(180deg) !important;
+}
+
+/* Optional: Darkens the top menu bar area */
+.my-dark-mode .docs-material-gm-rendered {
+    filter: invert(0.9) hue-rotate(180deg) !important;
+}

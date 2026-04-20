@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Sheets Simple Dark Mode",
+  "version": "1.2",
+  "icons": {
+    "128":"images/image.png"},
+  "permissions": ["storage", "scripting", "activeTab"],
+  "host_permissions": [
+    "https://docs.google.com/spreadsheets/*"
+  ],
+  "action": {
+    "default_icon":"images/image.png",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://docs.google.com/spreadsheets/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ]
+}
